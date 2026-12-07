@@ -1,4 +1,4 @@
-# Martins-05.languges
+# Martins-05.languages
 
 ## Linguagens e tecnologias
 
