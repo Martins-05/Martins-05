@@ -1,4 +1,4 @@
-# Olá! 👋
+# Martins-05
 
 Sou estudante/desenvolvedor e estou a aprender e a trabalhar com várias tecnologias.
 
@@ -28,3 +28,9 @@ Sou estudante/desenvolvedor e estou a aprender e a trabalhar com várias tecnolo
 ## Ferramentas
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Estatísticas do GitHub
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Martins-05&show_icons=true&theme=tokyonight)
+
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Martins-05&layout=compact&theme=tokyonight)
