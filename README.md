@@ -1,6 +1,6 @@
 # Martins-05
 
-Sou estudante/desenvolvedor e estou a aprender e a trabalhar com várias tecnologias.
+Sou estudante/programador e estou a aprender e a trabalhar com várias tecnologias.
 
 ## Desenvolvimento Web
 
