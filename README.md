@@ -21,6 +21,7 @@ Sou estudante/programador e estou a aprender e a trabalhar com várias tecnologi
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge)
 
+
 ## Bases de Dados
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -31,6 +32,6 @@ Sou estudante/programador e estou a aprender e a trabalhar com várias tecnologi
 
 ## Estatísticas do GitHub
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Martins-05&show_icons=true&theme=tokyonight)
+![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=Martins-05&show_icons=true&theme=tokyonight)
 
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Martins-05&layout=compact&theme=tokyonight)
+![Linguagens mais usadas](https://github-stats-extended.vercel.app/api/top-langs/?username=Martins-05&layout=compact&theme=tokyonight)
